@@ -380,7 +380,8 @@ public class MainActivity extends Activity {
     // launchers drop the home-screen shortcut when the icon changes.
 
     static final String[] ICON_THEMES = {"Nocturne", "Midnight", "Eclipse", "Daylight", "Ultra",
-        "Dive", "Friend", "Luxury", "Cherish", "Dexter"};
+        "Dive", "Friend", "Luxury", "Cherish", "Dexter",
+        "Premier", "GS", "Master", "Great", "Dream", "Moon", "Safari", "Beast", "Love", "Dusk", "Heal", "Quick"};
 
     SharedPreferences prefs() { return getSharedPreferences("pokedex", MODE_PRIVATE); }
 

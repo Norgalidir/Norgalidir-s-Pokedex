@@ -4,6 +4,22 @@ The version shown at the bottom of every page matches the newest entry here.
 Bump it with every set of changes you upload: the second number for fixes and
 small additions, the first for big new sections.
 
+## v2.81 · 16 Nov 2026
+
+- **Dusk Ball icon redrawn** to look like the real ball: green panels on a
+  black shell, with the orange band and button.
+
+## v2.80 · 16 Nov 2026
+
+- **Twelve new Poké Ball themes**, each with its own colours, opening and a
+  matching app icon (PC, phone and Discord): Premier, GS, Master, Great,
+  Dream, Moon, Safari, Beast, Love, Dusk, Heal and Quick. The GS Ball icon has
+  "GS" engraved on the ball and a faint GS pattern behind it; Master has its
+  M and pink bumps, Moon its crescent, Love its heart, Heal its cross.
+  Premier and Heal are light themes.
+- **Regional form filters** in Browse → Filters → Forms: Alolan, Galarian,
+  Hisuian or Paldean forms, or every regional form at once.
+
 ## v2.79 · 16 Nov 2026
 
 - **Discord Rich Presence** (PC app). While Discord is open, your profile shows

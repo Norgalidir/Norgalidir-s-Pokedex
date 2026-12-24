@@ -1,7 +1,7 @@
 // Personal Pokédex — designed and built by GK, 2026.
 // Offline support for the Pokédex. Bump VERSION after changing any file so
 // phones pick up the new copy on their next online visit.
-const VERSION = 'pokedex-v87';
+const VERSION = 'pokedex-v89';
 const CORE = [
   "./",
   "./index.html",
